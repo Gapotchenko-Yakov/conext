@@ -14,12 +14,12 @@
   },
   "lint-staged": {
     "client/**/*.{ts,js,vue}": [
-      "npm --prefix client run lint",
-      "npm --prefix client run format"
+      "npm --prefix client run format",
+      "npm --prefix client run lint:fix"
     ],
     "server/**/*.ts": [
-      "npm --prefix server run lint",
-      "npm --prefix server run format"
+      "npm --prefix server run format",
+      "npm --prefix server run lint:fix"
     ]
   }
 }
