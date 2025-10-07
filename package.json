@@ -1,0 +1,25 @@
+{
+  "scripts": {
+    "prepare": "husky install",
+    "dev": "docker-compose up",
+    "dev:client": "npm run dev --prefix client",
+    "dev:server": "npm run start:dev --prefix server",
+    "lint-staged": "lint-staged"
+  },
+  "devDependencies": {
+    "@commitlint/cli": "^20.1.0",
+    "@commitlint/config-conventional": "^20.0.0",
+    "husky": "^9.1.7",
+    "lint-staged": "^16.2.3"
+  },
+  "lint-staged": {
+    "client/**/*.{ts,js,vue}": [
+      "npm --prefix client run lint",
+      "npm --prefix client run format"
+    ],
+    "server/**/*.ts": [
+      "npm --prefix server run lint",
+      "npm --prefix server run format"
+    ]
+  }
+}
