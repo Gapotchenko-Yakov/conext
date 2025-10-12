@@ -14,7 +14,7 @@ import {
   NIcon,
   NCard,
 } from 'naive-ui';
-import { AppButton, AppIcon } from '../ui';
+import { AppIcon } from '../ui';
 
 export const globalComponents = [
   { name: 'NButton', component: NButton },
@@ -31,6 +31,5 @@ export const globalComponents = [
   { name: 'NModal', component: NModal },
   { name: 'NForm', component: NForm },
   { name: 'NFormItem', component: NFormItem },
-  { name: 'AppButton', component: AppButton },
   { name: 'AppIcon', component: AppIcon },
 ];
