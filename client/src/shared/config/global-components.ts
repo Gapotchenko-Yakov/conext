@@ -1,0 +1,31 @@
+import {
+  NButton,
+  NInput,
+  NSelect,
+  NCheckbox,
+  NCheckboxGroup,
+  NRadioGroup,
+  NRadio,
+  NSwitch,
+  NDatePicker,
+  NModal,
+  NForm,
+  NFormItem,
+  NIcon,
+} from 'naive-ui';
+
+export const globalComponents = [
+  { name: 'NButton', component: NButton },
+  { name: 'NIcon', component: NIcon },
+  { name: 'NInput', component: NInput },
+  { name: 'NSelect', component: NSelect },
+  { name: 'NCheckbox', component: NCheckbox },
+  { name: 'NCheckboxGroup', component: NCheckboxGroup },
+  { name: 'NRadioGroup', component: NRadioGroup },
+  { name: 'NRadio', component: NRadio },
+  { name: 'NSwitch', component: NSwitch },
+  { name: 'NDatePicker', component: NDatePicker },
+  { name: 'NModal', component: NModal },
+  { name: 'NForm', component: NForm },
+  { name: 'NFormItem', component: NFormItem },
+];
