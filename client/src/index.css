@@ -43,3 +43,9 @@
   --app-header-height: 60px;
 }
 
+/* Общие стили для каждой страницы */
+.page {
+  min-height: 100%;
+  background-color: var(--n-card-color);
+  border-radius: var(--n-border-radius);
+}

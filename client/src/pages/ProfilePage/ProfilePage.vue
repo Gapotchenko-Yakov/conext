@@ -1,5 +1,5 @@
 <template>
-  <div>Profile Page for ID = {{ id }}</div>
+  <div class="page">Profile Page for ID = {{ id }}</div>
 </template>
 
 <script setup lang="ts">

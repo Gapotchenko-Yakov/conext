@@ -1,5 +1,5 @@
 <template>
-  <div>About Page</div>
+  <div class="page">About Page</div>
 </template>
 
 <script setup lang="ts"></script>
