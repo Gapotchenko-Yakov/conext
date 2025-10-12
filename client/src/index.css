@@ -1,0 +1,45 @@
+:root {
+  /* Основные цвета Naive UI */
+  --n-primary-color: #f2b66a; /* тёплый песочный для основного акцента */
+  --n-success-color: #52c41a; /* зелёный для успеха и подтверждений */
+  --n-info-color: #f7e3b5; /* мягкий жёлто-персиковый для инфо */
+  --n-warning-color: #ffd89b; /* лёгкий оранжево-жёлтый для предупреждений */
+  --n-error-color: #f5222d; /* красный для ошибок */
+
+  /* Фоновые и базовые цвета */
+  --n-base-color: #fffdf7; /* светлый, уютный фон */
+  --n-base-color-dark: #2c2a28; /* тёмный фон для dark mode */
+  --n-body-color: #fffdf7; /* используется для body */
+  --n-card-color: #f9f6f0; /* чуть контрастнее базового для карточек */
+  --n-popover-color: #fffdf7;
+  --n-modal-color: #fffdf7;
+  --n-table-header-color: #fffdf7;
+  --n-tag-color: #fffdf7;
+
+  /* Текст и ссылки */
+  --n-text-color: #3e2f2f; /* основной текст */
+  --n-text-color-secondary: #7a6f6f; /* вторичный текст */
+  --n-link-color: #f2b66a; /* ссылки в цвет основного акцента */
+  --n-link-hover-color: #f2a946; /* hover ссылки чуть ярче */
+
+  /* Границы и разделители */
+  --n-border-color: #e6e0d6; /* мягкие границы */
+  --n-border-color-hover: #d9d3c7; /* hover границ */
+  --n-divider-color: #e6e0d6; /* разделители */
+
+  --n-header-color: #fff0e5; /* чуть теплее, мягкий фон для хедера */
+  --n-footer-color: #fff0e5; /* такой же или чуть темнее для футера */
+
+  /* Иконки */
+  --icon-color: var(--color-primary);
+  --icon-color-hover: var(--color-link-hover);
+  --icon-size-xs: 16px;
+  --icon-size-sm: 24px;
+  --icon-size-md: 32px;
+  --icon-size-lg: 48px;
+  --icon-size-xl: 64px;
+
+  /* Размеры */
+  --app-header-height: 60px;
+}
+
