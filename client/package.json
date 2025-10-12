@@ -24,6 +24,8 @@
     "@eslint/json": "^0.13.2",
     "@eslint/markdown": "^7.4.0",
     "@types/node": "^24.6.0",
+    "@vicons/ionicons5": "^0.13.0",
+    "@vicons/utils": "^0.1.4",
     "@vitejs/plugin-vue": "^6.0.1",
     "@vue/tsconfig": "^0.8.1",
     "eslint": "^9.37.0",
